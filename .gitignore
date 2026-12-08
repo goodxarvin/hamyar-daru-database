@@ -1,0 +1,85 @@
+# ==========================================
+# PostgreSQL Data & Persistence (Bind Mounts)
+# ==========================================
+# Ignore local directories mapped to /var/lib/postgresql/data
+pgdata/
+postgres-data/
+postgres_data/
+db-data/
+db_data/
+data/postgres/
+data/postgresql/
+*.pgdata/
+
+# ==========================================
+# Database Dumps, Backups & Exports
+# ==========================================
+*.sql
+*.sql.gz
+*.sql.bz2
+*.sql.xz
+*.dump
+*.backup
+*.bak
+*.tar
+*.tar.gz
+dumps/
+backups/
+
+# Keep specific initialization scripts if you use /docker-entrypoint-initdb.d/
+!init.sql
+!schema.sql
+!seed.sql
+!docker/postgres/init/*.sql
+!initdb/*.sql
+
+# ==========================================
+# Secrets & Environment Variables
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.template
+*password*
+*secret*
+pgpass.conf
+.pgpass
+.pg_service.conf
+
+# ==========================================
+# Logs, Sockets & Temporary Files
+# ==========================================
+*.log
+pg_log/
+log/
+logs/
+*.pid
+*.sock
+*.lock
+tmp/
+temp/
+
+# ==========================================
+# Local Docker Compose Overrides
+# ==========================================
+docker-compose.override.yml
+compose.override.yml
+
+# ==========================================
+# DB Client & Tooling Artifacts
+# ==========================================
+.psql_history
+.pgadmin/
+pgadmin-data/
+.dbeaver/
+.datagrip/
+
+# ==========================================
+# OS & Editor Defaults
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
